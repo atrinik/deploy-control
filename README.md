@@ -56,7 +56,7 @@ bundles a newer npm and no longer includes Corepack, and this repository does
 not use Corepack. Install the pinned npm explicitly, as CI does:
 
 ```sh
-npm install --global npm@11.16.0
+npm install --global --ignore-scripts npm@11.16.0
 npm ci
 npm run check
 npm run deploy:dry-run
