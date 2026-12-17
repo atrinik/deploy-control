@@ -73,8 +73,6 @@ boundaries.
   source, validation, and server image build.
 - [`atrinik/github-settings`](https://github.com/atrinik/github-settings) owns
   organization repository, Actions, App, and secret-name governance.
-- [`atrinik/atrinik`](https://github.com/atrinik/atrinik) owns workspace
-  registration and cross-repository coordination.
 - [`atrinik/observatory`](https://github.com/atrinik/observatory) may consume
   operator-safe build and deployment status in the future.
 - [`atrinik/metaserver-worker`](https://github.com/atrinik/metaserver-worker)
