@@ -34,8 +34,7 @@ git diff --check
 
 Use immutable action references, least-privilege workflow permissions, and
 reviewed Cloudflare bindings. Changes to repository or App policy also require
-coordination with `atrinik/github-settings`; changes to workspace ownership
-require coordination with `atrinik/atrinik`.
+coordination with `atrinik/github-settings`.
 
 ## Delivery
 
